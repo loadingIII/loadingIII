@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=%E5%88%98%E8%8F%81&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=Backend%20%2F%20AI%20Application%20Developer&descAlignY=78&descSize=16" alt="刘菁" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8593A,100:D98E2B&height=200&section=header&text=%E5%88%98%E8%8F%81&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=Backend%20%2F%20AI%20Application%20Developer&descAlignY=78&descSize=16" alt="刘菁" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Hi%2C+I'm+Liu+Jing;Backend+%26+AI+Application+Developer;FastAPI+%C2%B7+Spring+Boot+%C2%B7+LangGraph+%C2%B7+Vue&font=Fira+Code&size=20&center=true&vCenter=true&pause=1200&width=480&height=45&color=7AA2F7" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Hi%2C+I'm+Liu+Jing;Backend+%26+AI+Application+Developer;FastAPI+%C2%B7+Spring+Boot+%C2%B7+LangGraph+%C2%B7+Vue&font=Fira+Code&size=20&center=true&vCenter=true&pause=1200&width=480&height=45&color=F0764F" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-6C3AE0?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG-C2410C?style=flat-square" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
