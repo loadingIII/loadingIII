@@ -14,8 +14,7 @@
 ## 关于我
 
 - 广东工业大学 · 信息管理与信息系统（主辅修班），辅修计算机科学与技术
-- GPA 4.053 / 5.0（专业前 10%），大学英语六级
-- 求职方向：后端开发 / AI 应用开发
+- 兴趣方向：后端开发 / AI 应用开发
 - 熟悉 Python、Java，常用 Spring Boot、FastAPI、MySQL、Redis、LangChain / LangGraph
 - 日常使用 Claude Code、Codex 等 AI 编程工具提效
 
